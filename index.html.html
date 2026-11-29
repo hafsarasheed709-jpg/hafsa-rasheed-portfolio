@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hafsa Rasheed | Mathematics & Machine Learning</title>
+<meta name="description" content="Portfolio of Hafsa Rasheed, Mathematics and Machine Learning professional based in Multan, focused on solving real business problems with data.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f0;--sf:#fff;--tx:#26292b;--mu:#5d6568;--ln:#e3dccd;--tl:#0f766e;--tl2:#d9f0ec;--c0:#c2410c;--bt:#fff}
+[data-theme=dark]{--bg:#0f1514;--sf:#172120;--tx:#e8efed;--mu:#9bb0ab;--ln:#27373a;--tl:#2dd4bf;--tl2:#15302e;--c0:#fb923c;--bt:#06201d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Source Sans 3',system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;font-size:17px;transition:background .3s}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--tl);outline-offset:3px}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:19px}.logo b{color:var(--tl)}
+nav ul{display:flex;gap:20px;list-style:none;font-size:15px;color:var(--mu)}
+nav ul a{padding:4px 0;border-bottom:2px solid transparent}
+nav ul a.on,nav ul a:hover{color:var(--tl);border-color:var(--tl)}
+.ib{background:none;border:1px solid var(--ln);color:var(--tx);border-radius:8px;width:38px;height:38px;cursor:pointer;font-size:17px}
+#mb{display:none}
+section{padding:80px 0}section.alt{background:color-mix(in srgb,var(--tl2) 35%,var(--bg))}
+.h{margin-bottom:34px}.h small{color:var(--tl);font-weight:600}.h h2{font-size:clamp(27px,4vw,38px)}.h p{color:var(--mu);margin-top:8px;max-width:640px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:22px;transition:.25s}
+.card:hover{border-color:var(--tl);transform:translateY(-3px)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.btn{display:inline-block;padding:11px 22px;border-radius:9px;font-weight:600;border:1px solid var(--tl);cursor:pointer;font:600 16px 'Source Sans 3',sans-serif;transition:.2s;background:none;color:var(--tl)}
+.btn.p{background:var(--tl);color:var(--bt)}.btn:hover{transform:translateY(-2px);opacity:.9}
+.tag{display:inline-block;font-size:13.5px;padding:3px 11px;border-radius:99px;background:var(--tl2);color:var(--tl);margin:0 6px 6px 0;font-weight:600}
+/* hero */
+#home{position:relative;padding:70px 0 60px;overflow:hidden}#hc{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px)}.hero .sub{font-size:20px;color:var(--tl);margin:10px 0;font-weight:600}.hero p{color:var(--mu);max-width:580px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 14px}
+.chain{font-family:Fraunces,serif;font-size:16px;line-height:2}.chain i{color:var(--tl);font-style:normal}
+.fx{font:700 30px Fraunces,serif;color:var(--tl);margin-bottom:10px}
+/* inputs */
+label{font-size:14px;color:var(--mu);display:block}
+input[type=number],select,input[type=text],textarea{width:100%;padding:8px 10px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--tx);font:16px 'Source Sans 3',sans-serif}
+input[type=range]{width:100%;accent-color:var(--tl)}
+canvas.cv{width:100%;height:auto;background:var(--sf);border:1px solid var(--ln);border-radius:10px;display:block}
+.row{display:grid;gap:10px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid var(--ln);padding:6px 8px;text-align:center}th{background:var(--tl2);color:var(--tl)}
+.res{background:var(--tl2);border-radius:10px;padding:12px 14px;margin-top:12px;font-size:15.5px}
+.demo h3{font-size:21px;margin-bottom:6px}.demo>p{color:var(--mu);font-size:15px;margin-bottom:14px}
+.note{font-size:14px;color:var(--mu);border-left:3px solid var(--c0);padding-left:10px;margin-top:12px}
+pre{font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:12px;overflow:auto;max-height:260px}
+.step{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.step button{border:1px solid var(--ln);background:var(--sf);color:var(--tx);padding:8px 12px;border-radius:8px;cursor:pointer;font:600 14px 'Source Sans 3'}
+.step button.on{background:var(--tl);color:var(--bt);border-color:var(--tl)}
+.stat b{display:block;font:700 36px Fraunces,serif;color:var(--tl)}
+details{border-top:1px solid var(--ln);padding:10px 0}summary{cursor:pointer;font-weight:600}details p{color:var(--mu);margin-top:6px;font-size:16px}
+.tl{border-left:2px solid var(--ln);padding-left:24px}.tl h3{font-size:19px}.tl small{color:var(--tl);font-weight:600}
+.lv{font-size:12.5px}.lv.d{background:var(--tl);color:var(--bt)}.lv.a{background:var(--tl2);color:var(--tl)}.lv.l{background:none;border:1px dashed var(--mu);color:var(--mu)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.chips button{cursor:pointer;border:1px solid var(--ln);background:var(--sf);color:var(--tx);border-radius:99px;padding:5px 13px;font:15px 'Source Sans 3'}.chips button.on{background:var(--tl);color:var(--bt)}
+#top{position:fixed;right:18px;bottom:18px;opacity:0;pointer-events:none;transition:.3s;background:var(--tl);color:var(--bt);border-color:var(--tl)}#top.show{opacity:1;pointer-events:auto}
+footer{padding:26px 0;text-align:center;color:var(--mu);font-size:14px;border-top:1px solid var(--ln)}
+.rv{opacity:0;transform:translateY(18px);transition:.6s}.rv.on{opacity:1;transform:none}
+#pb{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--tl),var(--c0));z-index:60}
+#glow{position:fixed;width:440px;height:440px;border-radius:50%;pointer-events:none;z-index:0;left:-999px;top:-999px;transform:translate(-50%,-50%);background:radial-gradient(circle,color-mix(in srgb,var(--tl) 14%,transparent),transparent 65%)}
+.hero h1 .wd{display:inline-block;opacity:0;transform:translateY(46px) rotate(5deg);animation:wd .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes wd{to{opacity:1;transform:none}}
+.hero .sub{background:linear-gradient(100deg,var(--tl) 35%,var(--c0) 50%,var(--tl) 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.hero>div:first-child{animation:up .9s both}
+.hero>div:nth-child(2){animation:zin 1s .5s both,bob 5s 1.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes zin{from{opacity:0;transform:scale(.8) rotate(-4deg)}to{opacity:1;transform:none}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.sym{position:absolute;font:700 36px Fraunces,serif;color:var(--tl);opacity:.2;pointer-events:none;animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-24px) rotate(14deg)}}
+.mq{overflow:hidden;border-block:1px solid var(--ln);padding:12px 0;background:var(--sf)}
+.mq div{display:flex;gap:40px;width:max-content;animation:mq 32s linear infinite;font:600 18px Fraunces,serif;color:var(--tl)}
+.mq:hover div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#ffffff66,transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:130%}
+.h h2::after{content:"";display:block;height:3px;width:0;background:var(--tl);margin-top:8px;border-radius:3px;transition:width .9s .3s}
+.h.on h2::after{width:70px}
+.rv-l{transform:translateX(-60px)}.rv-r{transform:translateX(60px)}.rv-z{transform:scale(.9)}
+.tl{position:relative}.tl::before{content:"";position:absolute;left:-2px;top:0;width:2px;height:0;background:var(--tl);transition:height 1.3s}.tl.on::before{height:100%}
+#sk .tag{opacity:0;transform:scale(.5);transition:.45s cubic-bezier(.3,1.7,.5,1)}#sk.on .tag{opacity:1;transform:none}
+.step button.on{animation:pp 1.8s infinite}
+@keyframes pp{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--tl) 25%,transparent)}}
+@media(hover:none){#glow{display:none}}
+@media(max-width:860px){#mb{display:block}nav ul{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--bg);padding:14px 22px;border-bottom:1px solid var(--ln)}nav ul.open{display:flex}.hero,.g2,.g3{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}section{padding:60px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}.wd{opacity:1!important;transform:none!important}#sk .tag{opacity:1;transform:none}.tl::before{height:100%}.h h2::after{width:70px}.mq div{animation:none}}
+</style>
+</head>
+<body>
+<div id="pb"></div><div id="glow"></div>
+<nav><div class="w">
+<a href="#home" class="logo">Hafsa<b>.</b>Rasheed</a>
+<ul id="nl"><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#playground">Playground</a></li><li><a href="#lab">ML Lab</a></li><li><a href="#skills">Skills</a></li><li><a href="#reports">Reports</a></li><li><a href="#contact">Contact</a></li></ul>
+<span><button class="ib" id="tg" aria-label="Toggle dark mode">&#9680;</button> <button class="ib" id="mb" aria-label="Menu">&#9776;</button></span>
+</div></nav>
+
+<header id="home"><canvas id="hc" aria-hidden="true" width="1000" height="400"></canvas>
+<span class="sym" style="left:5%;top:16%">&sum;</span><span class="sym" style="left:44%;top:6%;animation-delay:-2s">&pi;</span><span class="sym" style="right:6%;top:12%;animation-delay:-4s">&int;</span><span class="sym" style="left:38%;bottom:6%;animation-delay:-1s">&infin;</span><span class="sym" style="right:3%;bottom:14%;animation-delay:-3s">&radic;</span>
+<div class="w hero">
+<div>
+<h1>Mathematics Meets Machine Learning</h1>
+<p class="sub">Hafsa Rasheed &middot; BS Mathematics</p>
+<p>Exploring mathematical foundations, intelligent algorithms, data-driven solutions and practical AI applications. Intern at Bank Alfalah, studying at BZU Multan.</p>
+<div class="btns"><a class="btn p" href="#projects">View Projects</a><a class="btn" href="#playground">Explore Interactive Lab</a><a class="btn" href="#contact">Contact Me</a></div>
+<div class="btns" style="margin-top:0"><a class="tag" href="https://www.linkedin.com/in/hafsa-rashid-a07909430" target="_blank" rel="noopener">LinkedIn</a><a class="tag" href="https://github.com/hafsarasheed709-jpg" target="_blank" rel="noopener">GitHub</a></div>
+</div>
+<div class="card"><div class="fx">f : X &rarr; {0, 1}</div>
+<div class="chain">Mathematics <i>&rarr;</i> Analytical Thinking <i>&rarr;</i> Algorithms <i>&rarr;</i> AI <i>&rarr;</i> Real-World Solutions</div></div>
+</div></header>
+<div class="mq" aria-hidden="true"><div id="mqi"></div></div>
+
+<section id="about"><div class="w">
+<div class="h rv"><small>About me</small><h2>Mathematics, with a practical purpose</h2></div>
+<div class="g2 rv"><div>
+<p>I am a mathematics professional with a BS Mathematics background from Bahauddin Zakariya University, Multan, having completed 20+ courses, with a strong focus on Machine Learning, Artificial Intelligence, and Data Analysis. I use mathematical thinking to understand data and approach practical industry problems, with banking internship exposure at Bank Alfalah.</p>
+<p style="margin-top:14px">I focus on solving real problems, not only on learning algorithms: understand the problem, analyze the data, then build a practical solution people can use to decide.</p></div>
+<div class="card"><h3>Education</h3><p style="margin-top:8px"><b>BS Mathematics</b><br>Bahauddin Zakariya University (BZU), Multan</p></div></div>
+<div class="g4" style="margin-top:34px" id="stats"></div>
+</div></section>
+
+<section id="experience" class="alt"><div class="w">
+<div class="h rv"><small>Experience</small><h2>Professional exposure</h2></div>
+<div class="tl rv"><small>15 July 2026 &ndash; 1 September 2026</small><h3>Intern &mdash; Bank Alfalah</h3><p style="color:var(--mu)">Professional internship experience in a banking environment, developing exposure to organizational processes, professional communication, and the practical business environment.</p></div>
+</div></section>
+
+<section id="projects"><div class="w">
+<div class="h rv"><small>Projects</small><h2>Featured case study</h2></div>
+<article class="card rv" style="margin-bottom:34px">
+<h3>FMCG Excess Inventory Risk Prediction</h3>
+<p style="color:var(--mu);margin:6px 0 10px">Decision-Tree-Based Excess Inventory Risk Prediction for FMCG Inventory Management</p>
+<span class="tag">Supervised Learning</span><span class="tag">Binary Classification</span><span class="tag">Decision Tree Classifier</span><span class="tag">Synthetic dataset</span>
+<details open><summary>Business problem and objective</summary><p>Excess inventory increases holding costs and ties up working capital. The objective is to predict, 7 days ahead, which products are at risk of excess inventory so inventory teams can act earlier.</p></details>
+<details><summary>Mathematical foundation</summary><p>A Decision Tree repeatedly splits the data on a feature threshold, choosing splits that make the resulting groups purer. The result is a set of readable rules that map inputs to a class: f : X &rarr; {0, 1}. Try it yourself in the <a href="#lab" style="color:var(--tl)">ML Lab</a>.</p></details>
+<details><summary>Dataset, features and target</summary><p>Synthetic demonstration dataset. Features: Current Stock, Sales Velocity, Demand Variability, Previous Replenishment, Reorder Level, Lead Time, Promotion Status, Seasonality. Target: <code>Excess_Inventory_Risk_7D</code> &mdash; 1 = predicted excess inventory risk, 0 = no predicted excess inventory risk.</p></details>
+<details><summary>Algorithm, training and evaluation</summary><p>Supervised binary classification with a Decision Tree Classifier, built with data analysis, a trained model, risk prediction, product risk status and a dashboard concept. The code, dataset and analysis are in the GitHub repository.</p></details>
+<details><summary>Limitations and next steps</summary><p>The data is synthetic and the project is a demonstration, not a production-ready system. Real business data and real-world validation would be required before any deployment. Possible next steps: testing on real inventory data and comparing against other models.</p></details>
+<details><summary>Potential business value</summary><p>Helps inventory teams identify potentially risky products earlier and support better inventory decisions.</p></details>
+<div class="btns"><a class="btn p" href="https://github.com/hafsarasheed709-jpg/fmcg-excess-inventory-risk-prediction-" target="_blank" rel="noopener">View Project</a><a class="btn" href="https://github.com/hafsarasheed709-jpg" target="_blank" rel="noopener">GitHub Repository</a><a class="btn" href="#lab">Try the Decision Tree Lab</a></div>
+</article>
+<div class="h rv"><small>All work</small><h2>Projects and applications</h2></div>
+<div class="row" style="grid-template-columns:1fr 240px"><div class="chips" id="cf"></div><input type="text" id="ps" placeholder="Search projects" aria-label="Search projects"></div>
+<div class="g3" id="pg"></div>
+</div></section>
+
+<section id="playground" class="alt"><div class="w">
+<div class="h rv"><small>Interactive</small><h2>Mathematical Playground</h2><p>Every result below is calculated live from your inputs. These are educational demonstrations.</p></div>
+<div class="g2">
+<div class="card demo rv"><h3>Function visualizer</h3><p>Change the type and parameters to see how the graph responds.</p>
+<div class="row"><select id="ft" aria-label="Function type"><option value="lin">Linear</option><option value="quad">Quadratic</option><option value="exp">Exponential</option><option value="sin">Sine</option><option value="cos">Cosine</option></select></div>
+<div class="row"><label id="la">a <b id="va"></b><input type="range" id="fa" min="-5" max="5" step="0.1"></label><label id="lb">b <b id="vb"></b><input type="range" id="fb" min="-5" max="5" step="0.1"></label><label id="lc">c <b id="vc"></b><input type="range" id="fc" min="-5" max="5" step="0.1"></label></div>
+<canvas class="cv" id="fcv" width="560" height="340"></canvas>
+<div class="res"><b id="feq"></b><br><span id="fnote"></span></div></div>
+
+<div class="card demo rv"><h3>Linear programming visualizer</h3><p>Two variables, x &ge; 0 and y &ge; 0, three constraints of the form ax + by &le; r.</p>
+<div class="row" style="grid-template-columns:1fr 1fr 1fr"><select id="lmode" aria-label="Objective"><option value="max">Maximize</option><option value="min">Minimize</option></select><label>Z = <input type="number" id="lc1" value="3"></label><label>x + <input type="number" id="lc2" value="2"></label></div>
+<div id="lcons"></div>
+<canvas class="cv" id="lcv" width="560" height="340"></canvas>
+<div class="res" id="lres"></div></div>
+
+<div class="card demo rv"><h3>Transportation model</h3><p>Two sources, three destinations. Change supply, demand and unit costs.</p>
+<div id="tin"></div><div id="tout"></div>
+<p class="note">Educational demonstration using the least-cost method. It gives a feasible starting solution, which is not guaranteed to be the minimum-cost solution.</p></div>
+
+<div class="card demo rv"><h3>Optimization concepts</h3><p>Pick a case to see the idea on a curve.</p>
+<div class="chips" id="oc"></div><canvas class="cv" id="ocv" width="560" height="260"></canvas><div class="res" id="otx"></div></div>
+</div></div></section>
+
+<section id="lab"><div class="w">
+<div class="h rv"><small>Machine Learning</small><h2>Decision Tree Lab</h2><p>A real Decision Tree (Gini impurity) is trained in your browser on a synthetic dataset. Metrics are computed on the held-out test points.</p></div>
+<div class="g2 demo rv"><div>
+<div class="row"><select id="dd" aria-label="Dataset"><option value="inv">Synthetic inventory risk</option><option value="ov">Overlapping classes</option></select>
+<label>Tree depth: <b id="vd"></b><input type="range" id="dp" min="1" max="10" value="3"></label>
+<label>Training share: <b id="vs"></b><input type="range" id="sp" min="50" max="90" step="5" value="70"></label></div>
+<canvas class="cv" id="dcv" width="560" height="360"></canvas>
+<p class="note" style="border-color:var(--tl)">Filled dots: training data. Ringed dots: test data. Shaded areas: the tree's decision regions (orange = class 0, teal = class 1).</p></div>
+<div><div class="res" id="dm"></div><h3 style="font-size:18px;margin:14px 0 6px">Decision rules</h3><pre id="dt"></pre>
+<p class="note">Synthetic data for teaching only. This is not my FMCG model and does not output its predictions.</p></div></div>
+<div class="h" style="margin-top:50px"><h2 style="font-size:28px">Machine Learning workflow</h2></div>
+<div class="card rv"><div class="step" id="wf"></div><p id="wt"></p></div>
+</div></section>
+
+<section id="skills" class="alt"><div class="w">
+<div class="h rv"><small>Skills</small><h2>Mathematics and technical skills</h2><p><span class="tag lv d">Demonstrated in a project</span><span class="tag lv a">Practically applied</span><span class="tag lv l">Currently learning</span></p></div>
+<div class="g4 rv" id="sk"></div>
+</div></section>
+
+<section id="reports"><div class="w">
+<div class="h rv"><small>Academic work</small><h2>Reports and academic projects</h2></div>
+<div class="g3 rv">
+<div class="card"><h3>Semester VII Progress Report</h3><p style="color:var(--mu);margin:8px 0 14px">My three-month progress report (September&ndash;November 2026) covering Machine Learning, Generative AI and Optimization Theory.</p><a class="btn p" href="https://hafsarasheed709-jpg.github.io/hafsa-rasheed-personal-portfolio-/reports/Hafsa_Rasheed_Progress_Report.pdf" target="_blank" rel="noopener">Download PDF</a></div>
+<div class="card"><h3>Class Reports Directory</h3><p style="color:var(--mu);margin:8px 0 14px">Interactive directory of the class Semester VII progress reports, with search, filters and a view option for every report.</p><a class="btn p" href="https://hafsarasheed709-jpg.github.io/hafsa-rasheed-personal-portfolio-/class-reports/index.html" target="_blank" rel="noopener">Open Class Reports</a></div>
+<div class="card"><h3>Functional Analysis in Action</h3><p style="color:var(--mu)">An academic poster and presentation connecting Functional Analysis with Artificial Intelligence and practical applications.</p></div>
+</div></div></section>
+
+<section id="assistant" class="alt"><div class="w">
+<div class="h rv"><small>Ask</small><h2>Portfolio assistant</h2><p>Answers come only from the information on this website.</p></div>
+<div class="card rv"><div class="chips" id="qc"></div><div class="row" style="grid-template-columns:1fr auto"><input type="text" id="qi" placeholder="Ask about education, projects, skills or contact" aria-label="Question"><button class="btn p" id="qb">Ask</button></div><div class="res" id="qa">Pick a question above or type your own.</div></div>
+</div></section>
+
+<section id="contact"><div class="w">
+<div class="h rv"><small>Contact</small><h2>Let's connect</h2><p>Open to learning opportunities, internships, and conversations about mathematics, data, and machine learning.</p></div>
+<div class="g2 rv"><div class="card"><p><b>Email</b><br><a href="mailto:hafsarasheed709@gmail.com" style="color:var(--tl)">hafsarasheed709@gmail.com</a></p><p style="margin-top:10px"><b>LinkedIn</b><br><a href="https://www.linkedin.com/in/hafsa-rashid-a07909430" target="_blank" rel="noopener" style="color:var(--tl)">linkedin.com/in/hafsa-rashid-a07909430</a></p><p style="margin-top:10px"><b>GitHub</b><br><a href="https://github.com/hafsarasheed709-jpg" target="_blank" rel="noopener" style="color:var(--tl)">github.com/hafsarasheed709-jpg</a></p><p style="margin-top:10px"><b>Location</b><br>Multan, Punjab, Pakistan</p></div>
+<div class="card"><div class="row"><label>Your name<input type="text" id="cn"></label><label>Message<textarea id="cm" rows="4"></textarea></label><button class="btn p" id="cs">Send by email</button></div><p class="note" style="border-color:var(--tl)">This opens your email app with the message ready to send.</p></div></div>
+</div></section>
+<footer>&copy; 2026 Hafsa Rasheed &middot; BS Mathematics, BZU Multan</footer>
+<button class="ib" id="top" aria-label="Back to top">&uarr;</button>
+
+<script>
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],v=id=>$('#'+id).value,R=[];
+const col=()=>{const s=getComputedStyle(document.documentElement),g=n=>s.getPropertyValue(n).trim();return{tl:g('--tl'),ln:g('--ln'),mu:g('--mu'),c0:g('--c0'),sf:g('--sf')}};
+const sg=n=>n<0?'\u2212 '+(-n).toFixed(1):'+ '+n.toFixed(1);
+function grid(cx,W,H,xr,yr,gx,gy){const c=col(),X=x=>(x-xr[0])/(xr[1]-xr[0])*W,Y=y=>H-(y-yr[0])/(yr[1]-yr[0])*H;cx.clearRect(0,0,W,H);cx.font='11px sans-serif';cx.fillStyle=c.mu;cx.lineWidth=1;
+for(let x=Math.ceil(xr[0]/gx)*gx;x<=xr[1];x+=gx){cx.strokeStyle=Math.abs(x)<1e-9?c.mu:c.ln;cx.beginPath();cx.moveTo(X(x),0);cx.lineTo(X(x),H);cx.stroke();cx.fillText(+x.toFixed(1),X(x)+2,H-3)}
+for(let y=Math.ceil(yr[0]/gy)*gy;y<=yr[1];y+=gy){cx.strokeStyle=Math.abs(y)<1e-9?c.mu:c.ln;cx.beginPath();cx.moveTo(0,Y(y));cx.lineTo(W,Y(y));cx.stroke();cx.fillText(+y.toFixed(1),3,Y(y)-2)}
+return{X,Y,c}}
+function curve(cx,g,f,xr,fr){fr=fr==null?1:fr;cx.strokeStyle=g.c.tl;cx.lineWidth=2.5;cx.beginPath();let s=0;for(let i=0;i<=300*fr;i++){const x=xr[0]+(xr[1]-xr[0])*i/300,y=f(x);if(!isFinite(y)||Math.abs(y)>1e3){s=0;continue}s?cx.lineTo(g.X(x),g.Y(y)):cx.moveTo(g.X(x),g.Y(y));s=1}cx.stroke()}
+
+/* theme, nav */
+try{const t=localStorage.getItem('th');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}
+$('#tg').onclick=()=>{const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('th',d)}catch(e){}R.forEach(f=>f())};
+$('#mb').onclick=()=>$('#nl').classList.toggle('open');
+$$('#nl a').forEach(a=>a.onclick=()=>$('#nl').classList.remove('open'));
+$('#top').onclick=()=>scrollTo({top:0});
+const secs=$$('section'),links=$$('#nl a');
+addEventListener('scroll',()=>{$('#top').classList.toggle('show',scrollY>600);let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
+if('IntersectionObserver' in window){const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.1});$$('.rv').forEach(e=>io.observe(e))}else $$('.rv').forEach(e=>e.classList.add('on'));
+
+/* hero canvas */
+(function(){const cv=$('#hc'),cx=cv.getContext('2d');if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;let t=0;
+function d(){const c=col(),W=cv.width,H=cv.height;cx.clearRect(0,0,W,H);cx.strokeStyle=c.tl;cx.lineWidth=1.5;
+for(let k=0;k<3;k++){cx.globalAlpha=.35-k*.08;cx.beginPath();for(let x=0;x<=W;x+=8){const y=H*.6+Math.sin(x/90+t+k)*(40+k*18)+Math.cos(x/47-t*.7)*14;x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()}
+cx.globalAlpha=.6;cx.fillStyle=c.tl;for(let i=0;i<14;i++){const x=(i*77+t*20)%W,y=H*.6+Math.sin(x/90+t)*40+Math.cos(x/47-t*.7)*14;cx.beginPath();cx.arc(x,y,3,0,6.3);cx.fill()}
+t+=.012;requestAnimationFrame(d)}d()})();
+
+/* projects */
+const P=[
+{t:'FMCG Excess Inventory Risk Prediction',c:'Machine Learning',d:'Decision Tree model predicting 7-day excess inventory risk on a synthetic dataset.',p:'Excess inventory raises holding costs and ties up working capital.',tools:'Python, Decision Tree Classifier',s:'Demonstration project',l:'Real business data is needed for deployment and validation.',a:[['GitHub','https://github.com/hafsarasheed709-jpg/fmcg-excess-inventory-risk-prediction-']]},
+{t:'BZU Exam / ERP Web App',c:'Web Applications',d:'Web application for exam and university management tasks.',p:'Organizes exam and university information in one place.',tools:'Web application, Vercel',s:'Live',l:'Built through AI-assisted development.',a:[['Live app','https://bzu-exam.vercel.app']]},
+{t:'Career Compass AI',c:'Web Applications',d:'Career guidance web app with a rule-based recommender, charts and PDF reports.',p:'Helps students explore career directions.',tools:'Streamlit, SQLite, Plotly, ReportLab',s:'University / portfolio project',l:'Combining a database, charts and reports in one app.',a:[]},
+{t:'Functional Analysis in Action',c:'Mathematics',d:'Poster and presentation linking Functional Analysis with Artificial Intelligence.',p:'Shows how abstract mathematical structures support modern AI ideas.',tools:'Functional Analysis',s:'Academic project',l:'Connecting abstract mathematics to practical applications.',a:[]},
+{t:'Semester VII Progress Report',c:'Educational Projects',d:'Three-month report covering Machine Learning, Generative AI and Optimization Theory.',p:'Documents learning progress, September to November 2026.',tools:'Machine Learning, Generative AI, Optimization Theory',s:'Completed',l:'Tracking learning across three subjects.',a:[['Download PDF','https://hafsarasheed709-jpg.github.io/hafsa-rasheed-personal-portfolio-/reports/Hafsa_Rasheed_Progress_Report.pdf']]},
+{t:'Class Reports Directory',c:'Web Applications',d:'Searchable directory of class Semester VII progress reports.',p:'Makes class reports easy to find and view.',tools:'Web application, search and filters',s:'Live',l:'Designing search and filters for a document directory.',a:[['Open directory','https://hafsarasheed709-jpg.github.io/hafsa-rasheed-personal-portfolio-/class-reports/index.html']]}];
+let pf='All';
+function rp(){const q=v('ps').toLowerCase();$('#pg').innerHTML=P.filter(x=>(pf==='All'||x.c===pf)&&(x.t+x.d+x.tools).toLowerCase().includes(q)).map(x=>`<div class="card"><span class="tag">${x.c}</span><h3 style="font-size:18px">${x.t}</h3><p style="color:var(--mu);font-size:15.5px;margin:6px 0">${x.d}</p><p style="font-size:14.5px"><b>Problem:</b> ${x.p}<br><b>Tools:</b> ${x.tools}<br><b>Role:</b> Author<br><b>Status:</b> ${x.s}<br><b>Key learning:</b> ${x.l}</p><div style="margin-top:10px">${x.a.map(a=>`<a class="tag" href="${a[1]}" target="_blank" rel="noopener">${a[0]}</a>`).join('')}</div></div>`).join('')||'<p>No projects match.</p>'}
+$('#cf').innerHTML=['All',...new Set(P.map(x=>x.c))].map(c=>`<button class="${c==='All'?'on':''}">${c}</button>`).join('');
+$('#cf').onclick=e=>{if(e.target.tagName!=='BUTTON')return;pf=e.target.textContent;$$('#cf button').forEach(b=>b.classList.toggle('on',b===e.target));rp()};
+$('#ps').oninput=rp;rp();
+$('#stats').innerHTML=[['20+','Courses completed'],[P.length,'Projects and reports'],[P.filter(x=>x.s==='Live').length,'Live applications'],[$$('.demo').length,'Interactive demos']].map(s=>`<div class="card stat"><b>${s[0]}</b>${s[1]}</div>`).join('');
+
+/* function visualizer */
+const FN={lin:{d:[1,0,0],n:[0,0,0],f:(a,b,c,x)=>a*x+b,e:(a,b)=>`y = ${a.toFixed(1)}x ${sg(b)}`,t:'a is the slope: larger |a| is steeper, negative a falls. b is the y-intercept: it moves the line up or down.'},
+quad:{d:[1,0,0],f:(a,b,c,x)=>a*x*x+b*x+c,e:(a,b,c)=>`y = ${a.toFixed(1)}x\u00B2 ${sg(b)}x ${sg(c)}`,t:'a controls the opening: positive opens up, negative opens down, larger |a| is narrower. b and c shift the vertex and the y-intercept.'},
+exp:{d:[1,.5,0],f:(a,b,c,x)=>a*Math.exp(b*x),e:(a,b)=>`y = ${a.toFixed(1)}\u00B7e^(${b.toFixed(1)}x)`,t:'a is the value at x = 0. b is the growth rate: positive grows, negative decays.'},
+sin:{d:[2,1,0],f:(a,b,c,x)=>a*Math.sin(b*x+c),e:(a,b,c)=>`y = ${a.toFixed(1)} sin(${b.toFixed(1)}x ${sg(c)})`,t:'a is the amplitude (height), b the frequency (more waves when larger), c the phase shift (slides the wave left or right).'},
+cos:{d:[2,1,0],f:(a,b,c,x)=>a*Math.cos(b*x+c),e:(a,b,c)=>`y = ${a.toFixed(1)} cos(${b.toFixed(1)}x ${sg(c)})`,t:'Same as sine but starts at its peak: a is the amplitude, b the frequency, c the phase shift.'}};
+let fp=1;function fv(){const k=v('ft'),F=FN[k],a=+v('fa'),b=+v('fb'),c=+v('fc');['a','b','c'].forEach((n,i)=>$('#v'+n).textContent=[a,b,c][i].toFixed(1));$('#lc').style.display=(k==='lin'||k==='exp')?'none':'';
+const cv=$('#fcv'),cx=cv.getContext('2d'),g=grid(cx,cv.width,cv.height,[-6,6],[-10,10],1,2);curve(cx,g,x=>F.f(a,b,c,x),[-6,6],fp);$('#feq').textContent=F.e(a,b,c);$('#fnote').textContent=F.t}
+function fd(){const d=FN[v('ft')].d;['fa','fb','fc'].forEach((id,i)=>$('#'+id).value=d[i]);fp=RM?1:0;(function st(){fp=Math.min(1,fp+.05);fv();if(fp<1)requestAnimationFrame(st)})()}
+$('#ft').onchange=fd;['fa','fb','fc'].forEach(id=>$('#'+id).oninput=fv);fd();R.push(fv);
+
+/* linear programming */
+const LD=[[2,1,18],[2,3,42],[3,1,24]];
+$('#lcons').innerHTML=LD.map((r,i)=>`<div class="row" style="grid-template-columns:1fr 1fr 1fr"><label>a<input type="number" id="l${i}a" value="${r[0]}"></label><label>b<input type="number" id="l${i}b" value="${r[1]}"></label><label>&le; r<input type="number" id="l${i}r" value="${r[2]}"></label></div>`).join('');
+function lp(){const c1=+v('lc1'),c2=+v('lc2'),mx=v('lmode')==='max',cons=LD.map((_,i)=>[+v(`l${i}a`),+v(`l${i}b`),+v(`l${i}r`)]),all=[...cons,[-1,0,0],[0,-1,0],[1,0,1e4],[0,1,1e4]],pts=[];
+for(let i=0;i<all.length;i++)for(let j=i+1;j<all.length;j++){const[a1,b1,r1]=all[i],[a2,b2,r2]=all[j],dt=a1*b2-a2*b1;if(Math.abs(dt)<1e-9)continue;const x=(r1*b2-r2*b1)/dt,y=(a1*r2-a2*r1)/dt;if(all.every(k=>k[0]*x+k[1]*y<=k[2]+1e-7)&&!pts.some(p=>Math.abs(p[0]-x)<1e-6&&Math.abs(p[1]-y)<1e-6))pts.push([x,y])}
+const cv=$('#lcv'),cx=cv.getContext('2d'),res=$('#lres'),W=cv.width,H=cv.height;
+if(!pts.length){grid(cx,W,H,[-1,10],[-1,10],1,1);res.textContent='Infeasible: no point satisfies all constraints.';return}
+const z=p=>c1*p[0]+c2*p[1];let best=pts[0];pts.forEach(p=>{if(mx?z(p)>z(best)+1e-9:z(p)<z(best)-1e-9)best=p});
+if(best[0]>9990||best[1]>9990){grid(cx,W,H,[-1,10],[-1,10],1,1);res.textContent='Unbounded: the objective can improve without limit in the feasible region.';return}
+const M=Math.max(1,...pts.flat()),lo=-.08*M,hi=1.2*M,g=grid(cx,W,H,[lo,hi],[lo,hi],Math.max(1,Math.round(M/8)),Math.max(1,Math.round(M/8)));
+const ce=[pts.reduce((s,p)=>s+p[0],0)/pts.length,pts.reduce((s,p)=>s+p[1],0)/pts.length],poly=[...pts].sort((p,q)=>Math.atan2(p[1]-ce[1],p[0]-ce[0])-Math.atan2(q[1]-ce[1],q[0]-ce[0]));
+cx.fillStyle=g.c.tl+'44';cx.beginPath();poly.forEach((p,i)=>i?cx.lineTo(g.X(p[0]),g.Y(p[1])):cx.moveTo(g.X(p[0]),g.Y(p[1])));cx.closePath();cx.fill();
+const ln=(a,b,r,st,w)=>{cx.strokeStyle=st;cx.lineWidth=w;cx.setLineDash(w<2?[6,4]:[]);cx.beginPath();if(Math.abs(b)>1e-9){cx.moveTo(g.X(lo),g.Y((r-a*lo)/b));cx.lineTo(g.X(hi),g.Y((r-a*hi)/b))}else{cx.moveTo(g.X(r/a),g.Y(lo));cx.lineTo(g.X(r/a),g.Y(hi))}cx.stroke();cx.setLineDash([])};
+cons.forEach(k=>{if(k[0]||k[1])ln(k[0],k[1],k[2],g.c.mu,1.5)});ln(c1,c2,z(best),g.c.c0,1);
+cx.fillStyle=g.c.tl;pts.forEach(p=>{cx.beginPath();cx.arc(g.X(p[0]),g.Y(p[1]),4,0,6.3);cx.fill()});cx.fillStyle=g.c.c0;cx.beginPath();cx.arc(g.X(best[0]),g.Y(best[1]),7,0,6.3);cx.fill();
+res.innerHTML=`<b>${mx?'Maximum':'Minimum'} Z = ${z(best).toFixed(2)}</b> at (x, y) = (${best[0].toFixed(2)}, ${best[1].toFixed(2)})<br>Corner points: ${pts.map(p=>`(${p[0].toFixed(1)}, ${p[1].toFixed(1)}) Z=${z(p).toFixed(1)}`).join(' &middot; ')}<br><span style="font-size:14px">Shaded: feasible region. Orange dot and dashed line: the optimum and the objective line through it.</span>`}
+$$('#lmode,#lc1,#lc2,#lcons input').forEach(e=>e.oninput=lp);lp();R.push(lp);
+
+/* transportation */
+$('#tin').innerHTML=`<table><tr><th></th>${[0,1,2].map(j=>`<th>Dest ${j+1}</th>`).join('')}<th>Supply</th></tr>${[0,1].map(i=>`<tr><th>Source ${i+1}</th>${[0,1,2].map(j=>`<td><input type="number" min="0" id="c${i}${j}" value="${[[4,6,8],[5,3,7]][i][j]}" aria-label="Cost ${i+1}-${j+1}"></td>`).join('')}<td><input type="number" min="0" id="s${i}" value="${[30,40][i]}" aria-label="Supply ${i+1}"></td></tr>`).join('')}<tr><th>Demand</th>${[0,1,2].map(j=>`<td><input type="number" min="0" id="d${j}" value="${[20,25,25][j]}" aria-label="Demand ${j+1}"></td>`).join('')}<td></td></tr></table><p style="font-size:14px;color:var(--mu);margin-top:6px">Cells hold unit costs.</p>`;
+function tr(){const S=[+v('s0'),+v('s1')].map(x=>Math.max(0,x)),D=[0,1,2].map(j=>Math.max(0,+v('d'+j))),C=[0,1].map(i=>[0,1,2].map(j=>+v(`c${i}${j}`))),ts=S[0]+S[1],td=D[0]+D[1]+D[2];let nt='Supply equals demand.';
+if(ts>td){D.push(ts-td);C.forEach(r=>r.push(0));nt='Supply exceeds demand: a dummy destination (cost 0) was added.'}else if(td>ts){S.push(td-ts);C.push(D.map(()=>0));nt='Demand exceeds supply: a dummy source (cost 0) was added.'}
+const s=[...S],d=[...D],A=S.map(()=>D.map(()=>0)),cells=[];S.forEach((_,i)=>D.forEach((_,j)=>cells.push([i,j])));cells.sort((p,q)=>C[p[0]][p[1]]-C[q[0]][q[1]]);
+cells.forEach(([i,j])=>{const q=Math.min(s[i],d[j]);if(q>0){A[i][j]=q;s[i]-=q;d[j]-=q}});let tot=0;A.forEach((r,i)=>r.forEach((q,j)=>tot+=q*C[i][j]));
+$('#tout').innerHTML=`<h3 style="font-size:16px;margin:12px 0 6px">Allocation (units)</h3><table><tr><th></th>${D.map((_,j)=>`<th>D${j+1}</th>`).join('')}<th>Supply</th></tr>${A.map((r,i)=>`<tr><th>S${i+1}</th>${r.map((q,j)=>`<td>${q}<br><small style="color:var(--mu)">cost ${C[i][j]}</small></td>`).join('')}<td>${S[i]}</td></tr>`).join('')}<tr><th>Demand</th>${D.map(x=>`<td>${x}</td>`).join('')}<td></td></tr></table><div class="res"><b>Total transportation cost = ${tot}</b><br>${nt}</div>`}
+$$('#tin input').forEach(e=>e.oninput=tr);tr();
+
+/* optimization concepts */
+const OC={'Local & global minimum':{f:x=>.08*x**4-.5*x*x+.3*x,xr:[-4,4],yr:[-3,5],t:'The curve has two valleys. The deeper one is the global minimum; the shallower one is only a local minimum.',pt:[[-2.75,'g'],[2.4,'l']]},
+'Maximum':{f:x=>5-.5*x*x,xr:[-4,4],yr:[-3,6],t:'A single peak: the maximum is where the function stops rising and starts falling.',pt:[[0,'g']]},
+'Feasible vs infeasible':{f:x=>x,xr:[-1,10],yr:[-1,10],t:'Only points satisfying every constraint are feasible. Here the feasible zone is 2 \u2264 x \u2264 7 (shaded); x = 9 is infeasible.',band:[2,7]},
+'Unbounded':{f:x=>Math.exp(x/2.5)-1,xr:[0,10],yr:[-1,10],t:'Maximizing this function with no upper limit on x has no answer: the value keeps growing, so the problem is unbounded.'}};
+let ok=Object.keys(OC)[0];$('#oc').innerHTML=Object.keys(OC).map(k=>`<button class="${k===ok?'on':''}">${k}</button>`).join('');
+function od(){const o=OC[ok],cv=$('#ocv'),cx=cv.getContext('2d'),g=grid(cx,cv.width,cv.height,o.xr,o.yr,1,1);if(o.band){cx.fillStyle=g.c.tl+'44';cx.fillRect(g.X(o.band[0]),0,g.X(o.band[1])-g.X(o.band[0]),cv.height)}curve(cx,g,o.f,o.xr);(o.pt||[]).forEach(p=>{cx.fillStyle=p[1]==='g'?g.c.tl:g.c.c0;cx.beginPath();cx.arc(g.X(p[0]),g.Y(o.f(p[0])),7,0,6.3);cx.fill()});if(o.band){cx.fillStyle=g.c.c0;cx.beginPath();cx.arc(g.X(9),g.Y(9),7,0,6.3);cx.fill()}$('#otx').textContent=o.t}
+$('#oc').onclick=e=>{if(e.target.tagName!=='BUTTON')return;ok=e.target.textContent;$$('#oc button').forEach(b=>b.classList.toggle('on',b===e.target));od()};od();R.push(od);
+
+/* decision tree */
+function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const DS={inv:{n:['stock coverage','sales velocity'],mk(){const r=rng(7),a=[];for(let i=0;i<200;i++){const x=r()*60,y=r()*100;let l=x-.25*y>18?1:0;if(r()<.1)l=1-l;a.push([x,y,l])}return a}},
+ov:{n:['feature 1','feature 2'],mk(){const r=rng(21),a=[],g=()=>(r()+r()+r()-1.5)*2.2;for(let i=0;i<200;i++){const l=i%2,c=l?5.5:3.5;a.push([c+g(),c+g(),l])}return a}}};
+function build(P,idx,d,mx){let c1=0;idx.forEach(i=>c1+=P[i][2]);const n=idx.length,c0=n-c1,nd={n,c0,c1,leaf:1,pred:c1>c0?1:0};if(d>=mx||!c0||!c1||n<2)return nd;
+let bg=1e9,bf,bt;for(let f=0;f<2;f++){const s=[...idx].sort((p,q)=>P[p][f]-P[q][f]);let l1=0;for(let k=0;k<n-1;k++){l1+=P[s[k]][2];if(P[s[k]][f]===P[s[k+1]][f])continue;const ln=k+1,rn=n-ln,r1=c1-l1,gi=(ln*(1-((l1/ln)**2+((ln-l1)/ln)**2))+rn*(1-((r1/rn)**2+((rn-r1)/rn)**2)))/n;if(gi<bg){bg=gi;bf=f;bt=(P[s[k]][f]+P[s[k+1]][f])/2}}}
+if(bf===undefined)return nd;const L=idx.filter(i=>P[i][bf]<=bt),Rr=idx.filter(i=>P[i][bf]>bt);nd.leaf=0;nd.f=bf;nd.t=bt;nd.L=build(P,L,d+1,mx);nd.R=build(P,Rr,d+1,mx);return nd}
+const pr=(nd,p)=>nd.leaf?nd.pred:pr(p[nd.f]<=nd.t?nd.L:nd.R,p);
+function txt(nd,nm,ind,out){if(out.length>70)return;if(nd.leaf){out.push(`${ind}\u2192 class ${nd.pred} (n=${nd.n}; 0:${nd.c0}, 1:${nd.c1})`);return}out.push(`${ind}if ${nm[nd.f]} \u2264 ${nd.t.toFixed(1)}  (n=${nd.n})`);txt(nd.L,nm,ind+'  ',out);out.push(`${ind}else`);txt(nd.R,nm,ind+'  ',out)}
+function dt(){const k=v('dd'),ds=DS[k],P=ds.mk(),mx=+v('dp'),fr=+v('sp')/100;$('#vd').textContent=mx;$('#vs').textContent=Math.round(fr*100)+'% train / '+Math.round(100-fr*100)+'% test';
+const r=rng(3),ix=P.map((_,i)=>i);for(let i=ix.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[ix[i],ix[j]]=[ix[j],ix[i]]}
+const nt=Math.round(fr*P.length),tr=ix.slice(0,nt),te=ix.slice(nt),tree=build(P,tr,0,mx);
+const acc=s=>s.filter(i=>pr(tree,P[i])===P[i][2]).length/s.length;let tp=0,fp=0,fn=0,tn=0;te.forEach(i=>{const p=pr(tree,P[i]),y=P[i][2];p&&y?tp++:p&&!y?fp++:!p&&y?fn++:tn++});
+const ta=acc(tr),ea=acc(te),pc=tp+fp?tp/(tp+fp):0,rc=tp+fn?tp/(tp+fn):0,f1=pc+rc?2*pc*rc/(pc+rc):0,pc_=x=>(x*100).toFixed(1)+'%';
+const hint=ta-ea>.08?'Training accuracy is well above test accuracy: a sign of overfitting.':(ta<.8&&ea<.8?'Both accuracies are low: a sign of underfitting. Try a deeper tree.':'Training and test accuracy are close: a reasonable fit.');
+$('#dm').innerHTML=`<b>Test accuracy ${pc_(ea)}</b> &middot; Train accuracy ${pc_(ta)}<br>Precision ${pc_(pc)} &middot; Recall ${pc_(rc)} &middot; F1 ${pc_(f1)}<table style="margin-top:8px"><tr><th></th><th>Pred 0</th><th>Pred 1</th></tr><tr><th>Actual 0</th><td>${tn}</td><td>${fp}</td></tr><tr><th>Actual 1</th><td>${fn}</td><td>${tp}</td></tr></table><div style="margin-top:8px;font-size:14.5px">${hint}</div>`;
+const out=[];txt(tree,ds.n,'',out);$('#dt').textContent=out.join('\n')+(out.length>70?'\n\u2026':'');
+const cv=$('#dcv'),cx=cv.getContext('2d'),W=cv.width,H=cv.height,c=col(),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+cx.clearRect(0,0,W,H);const gw=56,gh=36;for(let i=0;i<gw;i++)for(let j=0;j<gh;j++){const p=[x0+(i+.5)/gw*(x1-x0),y0+(1-(j+.5)/gh)*(y1-y0)];cx.fillStyle=(pr(tree,p)?c.tl:c.c0)+'33';cx.fillRect(i*W/gw,j*H/gh,W/gw+1,H/gh+1)}
+const X=x=>8+(x-x0)/(x1-x0)*(W-16),Y=y=>H-8-(y-y0)/(y1-y0)*(H-16);
+P.forEach((p,i)=>{cx.beginPath();cx.arc(X(p[0]),Y(p[1]),4,0,6.3);const cl=p[2]?c.tl:c.c0;if(te.includes(i)){cx.strokeStyle=cl;cx.lineWidth=2;cx.stroke()}else{cx.fillStyle=cl;cx.fill()}});
+cx.fillStyle=c.mu;cx.font='12px sans-serif';cx.fillText('x: '+ds.n[0]+'   y: '+ds.n[1],8,H-12)}
+['dd','dp','sp'].forEach(id=>$('#'+id).oninput=dt);dt();R.push(dt);
+
+/* workflow */
+const WF=[['Data Collection','Gather the raw records relevant to the question.','Example: product stock, sales and lead-time records.'],['Data Cleaning','Fix missing values, duplicates and inconsistent entries.','Example: filling or removing blank stock values.'],['Feature Selection','Choose the inputs that carry useful signal.','Example: keeping Current Stock and Sales Velocity.'],['Train/Test Split','Hold some data back so evaluation is honest.','Example: 70% to train, 30% to test.'],['Model Training','Let the algorithm learn patterns from the training data.','Example: a Decision Tree learns split rules.'],['Prediction','Apply the trained model to new cases.','Example: flagging a product as risk (1) or no risk (0).'],['Evaluation','Measure performance on data the model has not seen.','Example: accuracy, precision, recall, F1, confusion matrix.'],['Deployment','Put the model into real use and monitor it.','Example: a dashboard for the inventory team. Real data validation comes first.']];
+$('#wf').innerHTML=WF.map((s,i)=>`<button class="${i?'':'on'}">${i+1}. ${s[0]}</button>`).join('');
+function ws(i){$$('#wf button').forEach((b,j)=>b.classList.toggle('on',i===j));$('#wt').innerHTML=`<b>${WF[i][0]}.</b> ${WF[i][1]}<br><span style="color:var(--mu)">${WF[i][2]}</span>`}
+$$('#wf button').forEach((b,i)=>b.onclick=()=>ws(i));ws(0);
+
+/* skills */
+const SK={'Mathematics':[['Optimization Theory','d'],['Game Theory','l'],['Mathematical Modeling','a'],['Functional Analysis','d'],['Statistical Foundations','a']],'Machine Learning':[['Classification','d'],['Decision Trees','d'],['Model Evaluation','a'],['Data Preprocessing','a'],['Feature Engineering','l']],'Programming & Data':[['Python','d'],['NumPy','a'],['Pandas','a'],['Matplotlib','a']],'AI & Applications':[['Generative AI','l'],['Prompt Engineering','a'],['AI Application Development','d'],['Interactive Applications','d']]};
+$('#sk').innerHTML=Object.entries(SK).map(([k,a])=>`<div class="card"><h3 style="font-size:18px;margin-bottom:10px">${k}</h3>${a.map(s=>`<span class="tag lv ${s[1]}">${s[0]}</span>`).join('')}</div>`).join('');
+
+/* assistant */
+const KB=[[['education','study','degree','university','bzu','background','academic','course'],'Hafsa has a BS Mathematics background from Bahauddin Zakariya University (BZU), Multan, and has completed 20+ courses, with a strong focus on Machine Learning, Artificial Intelligence and Data Analysis.'],
+[['internship','bank','alfalah','experience','work'],'Hafsa completed an internship at Bank Alfalah from 15 July 2026 to 1 September 2026, gaining exposure to organizational processes, professional communication and the practical business environment.'],
+[['fmcg','inventory','project','machine','model','decision','tree','ml'],'The featured project is Decision-Tree-Based Excess Inventory Risk Prediction for FMCG Inventory Management. It is a supervised binary classification project that predicts 7-day excess inventory risk (1 = risk, 0 = no risk) on a synthetic demonstration dataset. It is not production-ready; real data would be needed for validation.'],
+[['app','application','apps','web','built','developed'],'Applications include the BZU Exam / ERP web app (live on Vercel), Career Compass AI (a Streamlit career guidance app) and the Class Reports Directory.'],
+[['math','mathematical','concept','explore','optimization','functional','game'],'Hafsa is exploring Optimization Theory, Functional Analysis, Game Theory, Mathematical Modeling and statistical foundations. Her poster covers Functional Analysis in Action.'],
+[['skill','python','tools','technology'],'Skills include Python, NumPy, Pandas, Matplotlib, Decision Trees, classification, model evaluation, prompt engineering and AI application development. See the Skills section for what is demonstrated, applied or being learned.'],
+[['report','progress','semester'],'The Semester VII Progress Report (September to November 2026) covers Machine Learning, Generative AI and Optimization Theory. It can be downloaded from the Reports section.'],
+[['goal','future','career','heading','aim'],'Hafsa wants to become an industry-oriented Machine Learning professional who solves real business problems using data, mathematics and machine learning.'],
+[['contact','email','linkedin','github','reach','location'],'Email: hafsarasheed709@gmail.com. LinkedIn: linkedin.com/in/hafsa-rashid-a07909430. GitHub: github.com/hafsarasheed709-jpg. Location: Multan, Punjab, Pakistan.']];
+function ask(q){q=(q||v('qi')).toLowerCase();let b=null,bs=0;KB.forEach(k=>{const s=k[0].filter(w=>q.includes(w)).length;if(s>bs){bs=s;b=k}});$('#qa').textContent=b?b[1]:'I can only answer from this portfolio. Try asking about education, the internship, projects, skills, reports or contact details.'}
+const QS=['What is Hafsa\'s academic background?','Explain her Machine Learning project.','What applications has she developed?','What mathematical concepts is she exploring?','How can I contact her?'];
+$('#qc').innerHTML=QS.map(q=>`<button>${q}</button>`).join('');
+$('#qc').onclick=e=>{if(e.target.tagName==='BUTTON'){$('#qi').value=e.target.textContent;ask()}};$('#qb').onclick=()=>ask();$('#qi').onkeydown=e=>{if(e.key==='Enter')ask()};
+
+/* contact */
+$('#cs').onclick=()=>{location.href='mailto:hafsarasheed709@gmail.com?subject='+encodeURIComponent('Portfolio message from '+(v('cn')||'a visitor'))+'&body='+encodeURIComponent(v('cm'))};
+
+/* extra motion */
+(function(){const h=$('.hero h1');h.innerHTML=h.textContent.split(' ').map((w,i)=>'<span class="wd" style="animation-delay:'+(.15+i*.14)+'s">'+w+'</span>').join(' ');
+const T=['Optimization','Machine Learning','Decision Trees','Linear Programming','Functional Analysis','Game Theory','Data Analysis','Generative AI','Mathematical Modeling'];
+$('#mqi').innerHTML=[0,1].map(()=>T.map(t=>'<span>'+t+' &#8226;</span>').join('')).join('');
+$$('.demo.rv,.card.rv,article.rv').forEach(e=>{const i=[...e.parentElement.children].indexOf(e);e.classList.add(i%2?'rv-r':'rv-l')});
+$$('.g3.rv,.g4.rv').forEach(e=>e.classList.add('rv-z'));
+$$('#sk .tag').forEach((t,i)=>t.style.transitionDelay=i*55+'ms');
+const pb=$('#pb'),gl=$('#glow');
+addEventListener('scroll',()=>{pb.style.width=scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100+'%'},{passive:true});
+addEventListener('mousemove',e=>{gl.style.left=e.clientX+'px';gl.style.top=e.clientY+'px'});
+if(RM)return;
+$$('#stats .stat b').forEach(b=>{const t=parseInt(b.textContent),s=b.textContent.replace(/\d/g,'');b.textContent='0'+s;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();const t0=performance.now();(function f(n){const p=Math.min(1,(n-t0)/1400);b.textContent=Math.round(t*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)})(t0)}}).observe(b)});
+const pg=$('#pg');
+pg.addEventListener('mousemove',e=>{const c=e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(700px) rotateY('+x*10+'deg) rotateX('+-y*10+'deg) translateY(-4px)'});
+pg.addEventListener('mouseout',e=>{const c=e.target.closest('.card');if(c&&!c.contains(e.relatedTarget))c.style.transform=''});
+let wi=0;const wt_=setInterval(()=>{wi=(wi+1)%WF.length;ws(wi)},3500);$('#wf').addEventListener('click',()=>clearInterval(wt_));
+})();
+</script>
+</body>
+</html>
